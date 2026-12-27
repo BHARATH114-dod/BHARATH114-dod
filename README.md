@@ -21,7 +21,6 @@
 ---
 
 ## 🧑‍💻 About Me
-## 🧑‍💻 About Me
 
 I'm **Bharath Chalapathi**, a Computer Science Engineering student and aspiring software developer passionate about building real-world applications.
 
