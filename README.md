@@ -113,24 +113,6 @@ An offline desktop assistant that automates computer tasks through voice command
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=BHARATH114-dod&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00C853&icon_color=00C853&text_color=C9D1D9" alt="GitHub Stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BHARATH114-dod&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=00C853&text_color=C9D1D9" alt="Top Languages" />
-
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=BHARATH114-dod&hide_border=true&background=0D1117&ring=00C853&fire=00C853&currStreakLabel=00C853" alt="GitHub Streak" />
-
-<br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=BHARATH114-dod&theme=onedark&no-frame=true&no-bg=true&margin-w=6&row=1&column=6" alt="Trophies" />
-
-</div>
-
----
 
 ## 📈 Contribution Activity
 
