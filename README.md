@@ -15,18 +15,36 @@
 
 ---
 
-## 🟢 `> whoami`
+## 🟢 `~/profile/about`
 
-```text
-NAME       : Bharath Chalapathi
-ROLE       : Computer Science Engineering Student
-COLLEGE    : Vemu Institute of Technology
-DEGREE     : B.Tech - CSE (2024–2027)
-CGPA       : 8.13
-LOCATION   : Andhra Pradesh, India
-INTERESTS  : Full Stack Development, AI, Problem Solving
-STATUS     : Learning | Building | Improving
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2000&pause=1000&color=00C853&center=true&vCenter=true&width=450&lines=%24+whoami;%24+loading+profile...;%24+developer+mode+activated" alt="Terminal animation"/>
+
+</div>
+
+```yaml
+╭────────────────── DEVELOPER PROFILE ──────────────────╮
+│                                                       │
+│  👤 NAME       Bharath Chalapathi                     │
+│  💻 ROLE       Student Developer                      │
+│  🎓 EDUCATION  B.Tech - Computer Science              │
+│  🏫 COLLEGE    Vemu Institute of Technology           │
+│  📅 DURATION   2024 - 2027                            │
+│  📊 CGPA       8.13                                   │
+│  📍 LOCATION   Andhra Pradesh, India                  │
+│                                                       │
+│  ⚡ FOCUS      Full Stack | AI | DSA                  │
+│  🚀 STATUS     Building & Learning                    │
+│                                                       │
+╰───────────────────────────────────────────────────────╯
 ```
+
+<div align="center">
+
+`[ SYSTEM ONLINE ]` 🟢 `[ DEVELOPER MODE ]`
+
+</div>
 
 ## 💻 `> about_me`
 
