@@ -6,9 +6,9 @@
 
 **Student Developer · Problem Solver · Tech Enthusiast**
 
-[![GitHub](https://img.shields.io/badge/GitHub-BHARATH114--dod-161B22?style=for-the-badge&logo=github&logoColor=00C853)](https://github.com/BHARATH114-dod)
+[![GitHub](https://img.shields.io/badge/GitHub-BHARATH114--dod-00C853?style=for-the-badge&logo=github&logoColor=161B22)](https://github.com/BHARATH114-dod)
 [![Profile Views](https://komarev.com/ghpvc/?username=BHARATH114-dod&label=PROFILE+VIEWS&color=00C853&style=for-the-badge)](https://github.com/BHARATH114-dod)
-[![Email](https://img.shields.io/badge/Email-Contact_Me-161B22?style=for-the-badge&logo=gmail&logoColor=00C853)](mailto:bharathchalapathi9@gmail.com)
+[![Email](https://img.shields.io/badge/Email-Contact_Me-00C853?style=for-the-badge&logo=gmail&logoColor=161B22)](mailto:bharathchalapathi9@gmail.com)
 
 </div>
 
@@ -68,7 +68,7 @@ I'm a **Computer Science Engineering** student at **Vemu Institute of Technology
 
 ## 🚀 Featured Projects
 
-### 🎓 1. Campus Orbis &nbsp;`Live`
+### 🎓 1. Campus Orbis
 **Full-Stack College Management Web Application**
 
 A web platform that simplifies everyday college activities through a clean interface and a robust backend.
@@ -79,29 +79,27 @@ A web platform that simplifies everyday college activities through a clean inter
 
 **Stack:** React · Python · PostgreSQL · Supabase
 
-🔗 [Live Website](https://campus-orbis-web.vercel.app/) · [Frontend Repo](https://github.com/BHARATH114-dod/campus-orbis-Frontend) · [Backend Repo](https://github.com/BHARATH114-dod/campus-orbis-backend)
+[![Live Website](https://img.shields.io/badge/🔗_LIVE_WEBSITE-00C853?style=for-the-badge&logoColor=161B22)](https://campus-orbis-web.vercel.app/)
 
 ---
 
-### 🤖 2. JARVIS &nbsp;`In Progress`
-**AI-Powered Personal Voice Assistant**
+### 🤖 2. JARVIS
+**AI-Powered Personal Voice Assistant** · `In Progress`
 
 A voice-driven assistant that responds to spoken commands and leverages AI for conversational answers and task handling.
 
 **Stack:** React · Python · Speech Recognition · Gemini API
 
-🔗 [Live Demo](https://my-jarvis-assistant.vercel.app/) · [Source Code](https://github.com/BHARATH114-dod/JARVIS)
+[![Live Demo](https://img.shields.io/badge/🔗_LIVE_DEMO-00C853?style=for-the-badge&logoColor=161B22)](https://my-jarvis-assistant.vercel.app/)
 
 ---
 
-### 🖥️ 3. ASTHA &nbsp;`In Progress`
-**AI-Powered Offline Desktop Voice Assistant**
+### 🖥️ 3. ASTHA
+**AI-Powered Offline Desktop Voice Assistant** · `In Progress`
 
 An offline desktop assistant that automates computer tasks through voice commands, with no internet dependency.
 
 **Stack:** Python · Speech Recognition · pyttsx3 · OS Automation
-
-🔗 [Source Code](https://github.com/BHARATH114-dod/ASTHA)
 
 ---
 
@@ -148,9 +146,9 @@ An offline desktop assistant that automates computer tasks through voice command
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=00C853)](https://github.com/BHARATH114-dod)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=00C853)](https://www.linkedin.com/feed/)
-[![Email](https://img.shields.io/badge/Email-161B22?style=for-the-badge&logo=gmail&logoColor=00C853)](mailto:bharathchalapathi9@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-00C853?style=for-the-badge&logo=github&logoColor=161B22)](https://github.com/BHARATH114-dod)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-00C853?style=for-the-badge&logo=linkedin&logoColor=161B22)](https://www.linkedin.com/feed/)
+[![Email](https://img.shields.io/badge/Email-00C853?style=for-the-badge&logo=gmail&logoColor=161B22)](mailto:bharathchalapathi9@gmail.com)
 
 </div>
 
