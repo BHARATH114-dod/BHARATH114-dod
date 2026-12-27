@@ -21,35 +21,16 @@
 ---
 
 ## 🧑‍💻 About Me
+## 🧑‍💻 About Me
 
-```python
-class Developer:
+I'm **Bharath Chalapathi**, a Computer Science Engineering student and aspiring software developer passionate about building real-world applications.
 
-    def __init__(self):
-        self.name = "Bharath Chalapathi"
-        self.role = "Student Developer"
-        self.education = "B.Tech CSE (2024-2027)"
-        self.languages = ["Python", "Java", "C"]
-        self.interests = [
-            "Full Stack Development",
-            "Artificial Intelligence",
-            "Problem Solving",
-            "Automation"
-        ]
-
-    def current_focus(self):
-        return [
-            "Building real-world applications",
-            "Developing AI-powered assistants",
-            "Practicing DSA",
-            "Learning new technologies"
-        ]
-
-me = Developer()
-```
-
----
-
+- 🎓 B.Tech in Computer Science & Engineering (2024–2027)
+- 💻 Interested in Full Stack Development and Backend Engineering.
+- 🤖 Exploring Artificial Intelligence and automation.
+- 🧠 Practicing Data Structures & Algorithms.
+- 🚀 Building projects using Python, Java, React and PostgreSQL.
+- 🎯 Always learning, building and improving.
 ## ⚡ Tech Stack
 
 <div align="center">
