@@ -13,15 +13,6 @@
 
 </div>
 
----
-
-## 🟢 `~/profile/about`
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2000&pause=1000&color=00C853&center=true&vCenter=true&width=450&lines=%24+whoami;%24+loading+profile...;%24+developer+mode+activated" alt="Terminal animation"/>
-
-</div>
 
 ## 🟢 `whoami`
 
