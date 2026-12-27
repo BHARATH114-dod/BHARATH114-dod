@@ -6,45 +6,27 @@
 
 <br/>
 
-**STUDENT DEVELOPER** • **PROGRAMMER** • **TECH ENTHUSIAST**
+**Student Developer | Programmer | Tech Enthusiast**
 
 [![GitHub](https://img.shields.io/badge/GitHub-BHARATH114--dod-161B22?style=for-the-badge&logo=github&logoColor=00C853)](https://github.com/BHARATH114-dod)
 [![Profile Views](https://komarev.com/ghpvc/?username=BHARATH114-dod&label=PROFILE+VIEWS&color=00C853&style=for-the-badge)](https://github.com/BHARATH114-dod)
 
 </div>
 
+---
 
-## 🟢 `whoami`
+## 👨‍💻 About Me
 
-<div align="center">
+I'm **Bharath Chalapathi**, a Computer Science Engineering student passionate about software development, artificial intelligence, and building practical applications.
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2500&pause=1000&color=00C853&center=true&vCenter=true&width=500&lines=%24+whoami;%3E+Bharath+Chalapathi;%3E+Student+Developer;%3E+Full+Stack+%26+AI+Enthusiast" alt="Terminal typing animation"/>
-
-**Bharath Chalapathi**
-
-Computer Science Engineering Student
-
-</div>
-
-- 🎓 **Education:** B.Tech CSE — Vemu Institute of Technology
-- 📅 **Duration:** 2024–2027
-- 📊 **CGPA:** 8.13
-- 📍 **Location:** Andhra Pradesh, India
-- 💻 **Interests:** Full Stack Development, AI & Problem Solving
-- 🚀 **Currently:** Learning, building and improving.
-
-## 💻 `> about_me`
-
-I'm a Computer Science Engineering student passionate about software development, artificial intelligence, and building practical applications.
-
-- 🎓 Pursuing B.Tech in Computer Science Engineering.
-- 💻 Interested in Full Stack Development.
-- 🤖 Exploring AI-powered applications and automation.
+- 🎓 B.Tech in Computer Science Engineering (2024–2027)
+- 🏫 Vemu Institute of Technology
+- 📊 CGPA: 8.13
+- 💻 Interested in Full Stack Development and AI.
 - 🧠 Practicing Data Structures and Algorithms.
-- 🚀 Building projects that solve real-world problems.
-- 📚 Always learning and improving my skills.
+- 🚀 Building projects and exploring new technologies.
 
-## 🛠️ `> tech_stack`
+## 🛠️ Technical Skills
 
 **Programming Languages**
 
@@ -77,9 +59,9 @@ I'm a Computer Science Engineering student passionate about software development
 
 ---
 
-## 🚀 `> featured_projects`
+## 🚀 Featured Projects
 
-### 🟢 01. Campus Orbis
+### 1. Campus Orbis
 
 **College Management Web Application**
 
@@ -89,82 +71,67 @@ A full-stack college management application designed to simplify college-related
 - Integrated REST APIs and database functionality.
 - Used PostgreSQL and Supabase.
 
-**Tech Stack:** React • Python • PostgreSQL • Supabase
+**Technologies:** React, Python, PostgreSQL, Supabase
 
-[🌐 Live Website](https://campus-orbis-web.vercel.app/) | [Frontend Repository](https://github.com/BHARATH114-dod/campus-orbis-Frontend) | [Backend Repository](https://github.com/BHARATH114-dod/campus-orbis-backend)
+[Live Website](https://campus-orbis-web.vercel.app/) · [Frontend Repository](https://github.com/BHARATH114-dod/campus-orbis-Frontend) · [Backend Repository](https://github.com/BHARATH114-dod/campus-orbis-backend)
 
-### 🟢 02. JARVIS
+### 2. JARVIS
 
-**AI-Powered Personal Voice Assistant**
-
-`STATUS: IN PROGRESS`
+**AI-Powered Personal Voice Assistant** · `In Progress`
 
 A personal voice assistant designed to interact through voice commands and AI capabilities.
 
-**Tech Stack:** React • Python • Speech Recognition • Gemini API
+**Technologies:** React, Python, Speech Recognition, Gemini API
 
-[🌐 Live Demo](https://my-jarvis-assistant.vercel.app/) | [Source Code](https://github.com/BHARATH114-dod/JARVIS)
+[Live Demo](https://my-jarvis-assistant.vercel.app/) · [Source Code](https://github.com/BHARATH114-dod/JARVIS)
 
-### 🟢 03. ASTHA
+### 3. ASTHA
 
-**AI-Powered Offline Desktop Voice Assistant**
-
-`STATUS: IN PROGRESS`
+**AI-Powered Offline Desktop Voice Assistant** · `In Progress`
 
 An offline desktop voice assistant designed to perform computer tasks through voice commands and local automation.
 
-**Tech Stack:** Python • Speech Recognition • pyttsx3 • OS Automation
+**Technologies:** Python, Speech Recognition, pyttsx3, OS Automation
 
 [Source Code](https://github.com/BHARATH114-dod/ASTHA)
 
 ---
 
-## 🏆 `> achievements_and_certifications`
+## 🏆 Achievements & Certifications
 
-- 🏆 Participated in a National-Level Hackathon at Adi Shankara College.
-- 💻 Participated in TCS CodeVita Season 14.
-- 📜 English Language & Communication Workshop.
-- 📜 Full Stack Developer Course – Simplilearn SkillUp.
-- 🧩 Actively practicing problems on LeetCode and HackerRank.
+- Participated in a National-Level Hackathon at Adi Shankara College.
+- Participated in TCS CodeVita Season 14.
+- English Language & Communication Workshop.
+- Full Stack Developer Course – Simplilearn SkillUp.
+- Actively practicing coding problems on LeetCode and HackerRank.
 
-## 📊 `> github_activity`
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=BHARATH114-dod&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00C853&icon_color=00C853&text_color=FFFFFF" alt="GitHub Statistics" />
-
-</div>
-
-## 🐍 `> contribution_snake`
+## 🐍 Contribution Activity
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/BHARATH114-dod/BHARATH114-dod/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake animation" />
+<img src="https://raw.githubusercontent.com/BHARATH114-dod/BHARATH114-dod/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" width="100%" />
 
 </div>
 
-## 🌐 `> connect_with_me`
+## 🌐 Connect With Me
 
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=00C853)](https://github.com/BHARATH114-dod)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=00C853)](https://www.linkedin.com/)
 
 </div>
 
-## 🗣️ `> languages_known`
+## 🗣️ Languages Known
 
-- Telugu
-- Tamil
-- English
+Telugu · Tamil · English
 
 ---
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=00C853&center=true&vCenter=true&width=500&lines=Keep+Learning...;Keep+Building...;Keep+Growing...;Thanks+for+visiting!" alt="Footer typing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=00C853&center=true&vCenter=true&width=500&lines=Keep+Learning.;Keep+Building.;Keep+Growing.;Thanks+for+visiting+my+profile!" alt="Footer animation" />
 
-**`[ END OF README ]`**
-
-⭐ **Code. Create. Innovate. Repeat.**
+**Code. Create. Innovate. Repeat.**
 
 </div>
